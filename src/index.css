@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-champagne text-ink font-sans antialiased; }
+  ::selection { @apply bg-brand-200 text-noir; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { @apply bg-champagne; }
+  ::-webkit-scrollbar-thumb { @apply bg-noir-muted; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-noir-soft; }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #e4aa2a 0%, #c8901a 40%, #f5dc8e 65%, #c8901a 100%);
+  }
+  .kicker {
+    @apply inline-block text-[10px] font-semibold uppercase tracking-luxe text-brand-600;
+  }
+  .chip {
+    @apply inline-flex items-center gap-2 border border-noir-border bg-transparent px-4 py-1.5 text-[10px] font-semibold uppercase tracking-luxe text-ink-muted;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[11px] font-semibold uppercase tracking-luxe transition-all duration-200 focus:outline-none;
+  }
+  .btn-primary {
+    @apply btn bg-noir text-brand-300 hover:bg-noir-soft hover:-translate-y-0.5 hover:shadow-noir;
+  }
+  .btn-outline {
+    @apply btn border border-noir-border bg-transparent text-ink hover:border-noir hover:bg-noir hover:text-brand-300;
+  }
+  .btn-gold {
+    @apply btn bg-brand-600 text-ivory hover:bg-brand-700 hover:-translate-y-0.5 hover:shadow-glow;
+  }
+  .card-surface {
+    @apply border border-brand-100 bg-paper shadow-card;
+  }
+  .rule {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c8901a 30%, #e4aa2a 50%, #c8901a 70%, transparent);
+  }
+}
+
+/* Noir section với ánh vàng nhạt */
+.noir-section {
+  background-color: #0f0e0c;
+  background-image:
+    radial-gradient(ellipse at 15% 50%, rgba(168,118,19,0.10) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 20%, rgba(168,118,19,0.06) 0%, transparent 50%);
+}
+
+/* Gold shimmer line */
+.gold-line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #e4aa2a 30%, #f5dc8e 50%, #e4aa2a 70%, transparent);
+}

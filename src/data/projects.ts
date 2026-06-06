@@ -56,7 +56,14 @@ export const projects: Project[] = [
     ],
     tools: ["Windows", "File Explorer"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "ha-thu-trang---22100164.pdf",
+      submittedAt: "15/03/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260315/tmphy82wz_ha-thu-trang---22100164.pdf",
+    },
+    requirementImg: "/img/bai1-yeucau.jpg",
+    proofImgs: ["/img/bai1-mc1.jpg"],
     aiNote:
       "Bài tập thực hành thao tác trực tiếp trên Windows, không sử dụng AI. Toàn bộ ảnh minh hoạ do chính tôi chụp màn hình.",
     lesson:
@@ -82,7 +89,14 @@ export const projects: Project[] = [
     ],
     tools: ["Google Scholar", "NotebookLM", "ChatGPT"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "baitap2_hathutrang.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260606/tmp1ohiy0_baitap2_hathutrang.docx",
+    },
+    requirementImg: "/img/bai2-yeucau.jpg",
+    proofImgs: ["/img/bai2-mc1.jpg"],
     aiNote:
       "Tài liệu tham khảo trích dẫn theo chuẩn Harvard. Việc đánh giá và xếp hạng độ tin cậy do tôi tự thực hiện dựa trên tiêu chí học thuật.",
     lesson:
@@ -108,7 +122,14 @@ export const projects: Project[] = [
     ],
     tools: ["ChatGPT", "Gemini", "Prompt Engineering"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "baitap3_hathutrang.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260606/tmpb8xecr_baitap3_hathutrang.docx",
+    },
+    requirementImg: "/img/bai3-yeucau.jpg",
+    proofImgs: ["/img/bai3-mc1.jpg"],
     aiNote:
       "Bài sử dụng AI (ChatGPT, Gemini) để thử nghiệm prompt. Toàn bộ prompt, kết quả AI và phần phân tích được trình bày minh bạch trong báo cáo.",
     lesson:
@@ -132,7 +153,14 @@ export const projects: Project[] = [
     ],
     tools: ["Google Docs", "Google Drive", "Trello"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "baitap4_hathutrang.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260606/tmptrmhsg_baitap4_hathutrang.docx",
+    },
+    requirementImg: "/img/bai4-yeucau.jpg",
+    proofImgs: ["/img/bai4-mc1.jpg"],
     aiNote:
       "Báo cáo phản ánh trải nghiệm hợp tác thực tế; minh chứng thể hiện rõ tài khoản và đóng góp cá nhân của tôi.",
     lesson:
@@ -158,7 +186,14 @@ export const projects: Project[] = [
     ],
     tools: ["ChatGPT", "Canva AI", "Gemini"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "baitap5_hathutrang.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260606/tmpyyh5qr_baitap5_hathutrang.docx",
+    },
+    requirementImg: "/img/bai5-yeucau.jpg",
+    proofImgs: ["/img/bai5-mc1.jpg"],
     aiNote:
       "Bài sử dụng nhiều công cụ AI tạo sinh. Toàn bộ prompt, đầu ra AI và phần đóng góp cá nhân được ghi lại; bài có phân tích riêng về đạo đức khi dùng AI.",
     lesson:
@@ -184,7 +219,14 @@ export const projects: Project[] = [
     ],
     tools: ["ChatGPT", "Canva (infographic)", "Trích dẫn học thuật"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "baitap6_hathutrang.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100164/20260606/tmpv7uhcl_baitap6_hathutrang.docx",
+    },
+    requirementImg: "/img/bai6-yeucau.jpg",
+    proofImgs: ["/img/bai6-mc1.jpg"],
     aiNote:
       "Bài trực tiếp về dùng AI có trách nhiệm: mọi prompt và đầu ra AI được ghi lại và trích dẫn minh bạch. Bài có bộ nguyên tắc cá nhân và phân tích ranh giới gian lận học thuật.",
     lesson:
